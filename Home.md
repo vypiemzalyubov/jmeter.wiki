@@ -1,4 +1,4 @@
-JMeter Cheat Sheet
+## JMeter Cheat Sheet
 
 ### Plugins
 
