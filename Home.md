@@ -19,3 +19,5 @@
 - 5 Additional Graphs
 - WebSocket Sampler by Maciej Zaleski
 - WebSocket Samplers by Peter Doornbosch
+
+- [JMeter как инструмент для автоматизации функционального тестирования](https://habr.com/ru/companies/tochka/articles/741698/)
